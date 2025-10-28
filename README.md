@@ -22,14 +22,23 @@ Dự án này là một **demo đơn giản** minh họa việc thiết lập v�
 
 ## 🗂 Cấu trúc thư mục  
 HikariCP-LapTringMangJava/
+
 |— .gitignore
+
 |— pom.xml # cấu hình Maven
+
 |— src/
+
 |— main/
+
 |— java/
+
 |— your/package/…
+
 |— resources/
+
 |— application.properties
+
 |— README.md
 
 bash
